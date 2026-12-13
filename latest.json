@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0-beta.6",
-  "notes": "Interactive Bridge 2.0.0-beta.6. Actualización firmada por Bonemelt Labs.",
-  "pub_date": "2026-12-02T00:19:05Z",
+  "version": "2.0.0-beta.6.1",
+  "notes": "Interactive Bridge 2.0.0-beta.6.1. Actualización firmada por Bonemelt Labs.",
+  "pub_date": "2026-12-13T03:56:31Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaTZwRU4wcjllU2pxaUVyblVlWm1qYTVQQzYycy9PZC80Tm50UUVNSEo4UzFBM0IyRm9zTjdReUx4ckF3dXJFOXllNzlCWWtxWU5jQUVTak50VUNJdENQK002ZCtEcVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTcwNzQzCWZpbGU6SW50ZXJhY3RpdmUgQnJpZGdlXzIuMC4wLWJldGEuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4wLjAtYmV0YS42Cml2ZnFvQmZkUlVZNU9rcGt6aXBZbmNZb0JHSFFjRElRRnRxVzRScnRLMTQwbGV3VjVWVHp3dE93b2ZJMlhPYmlQZmR5bUF4cktVNi95R3AzVS9hUkRnPT0K",
-      "url": "https://github.com/Bonemelt-Studios/interactive-bridge-releases/releases/download/v2.0.0-beta.6/InteractiveBridge_2.0.0-beta.6_x64-setup.exe"
+      "url": "https://github.com/Bonemelt-Studios/interactive-bridge-releases/releases/download/v2.0.0-beta.6.1/InteractiveBridge_2.0.0-beta.6.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUaTZwRU4wcjllU21qa1ZXR2ttSiszUVVFaTk3S2Zyc0FjN0N1bjlQUVR3WHFkdEFaajZSL1o5bEVxc0QyZ0hsNU5hSnBsdGVRUFpmb0NhZktoQ2x5SGJCcGk3Mzk1T3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTM0MTkwCWZpbGU6SW50ZXJhY3RpdmUgQnJpZGdlXzIuMC4wLWJldGEuNi4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoyLjAuMC1iZXRhLjYuMQpqSkVmMmJxUDdFM3FUc1NtREc0UmdwT0FPaGU1TFlhQlZ0Z1ZVQ0hab3FRTXkrVUlQUFVKeTV2Z2tzOUw0MElpZFl2N0gvQmFaczBPSSt3VG1UOEtEQT09Cg=="
     }
   }
 }
